@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /testEntries/TestUser123 {
+      allow read: if true;
+      allow create, update: if request.resource.data.keys().hasOnly(['code', 'createdAt'])
+        && request.resource.data.code == 'TestUser123';
+      allow delete: if false;
+    }
+  }
+}
