@@ -1,0 +1,7 @@
+# Never commit personal hosting/database credentials
+/infinityfree/config.php
+
+# Local runtime files
+.DS_Store
+node_modules/
+*.log
