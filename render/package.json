@@ -1,0 +1,9 @@
+{
+  "name": "testuser123-render-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Arabic static profile served from a Docker container on Render",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

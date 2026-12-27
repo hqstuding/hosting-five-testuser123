@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: testuser123-docker
+    runtime: docker
+    plan: free
+    dockerContext: .
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
